@@ -1,0 +1,6 @@
+- Verwende .NET 10 und C#.
+- Verwende für das Frontend React + TypeScript
+- Verwende für das Backend 	ASP.NET Core / .NET 10
+- Verwende Datenbank PostgreSQL
+- Verwende EF Core als ORM
+- Verwende 	Microsoft.Extensions.AI mit eigener Routing-Schicht	für KI-Abstraktion
