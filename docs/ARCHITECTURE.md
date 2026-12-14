@@ -52,6 +52,15 @@ Vorgeschlagene Modulgrenzen: Domain, Application, Infrastructure, AI.Abstraction
 
 ## 4. Entscheidungsregister
 
+**Maßgeblicher Entscheidungsstatus und lokale Antwortvorlage:** [DECISIONS.md](DECISIONS.md). Die nachfolgende Tabelle dokumentiert den ursprünglichen Entwurfsstand; bei Abweichungen gilt DECISIONS.md (einschließlich ADR-21 bis ADR-23).
+
+Vertiefende Dokumente:
+
+- [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md) – Solution, Modulgrenzen, Abhängigkeiten, Deployment.
+- [AI_PIPELINE.md](AI_PIPELINE.md) – Provider, Routing, Agenten, Evaluation und Tokenbudget.
+- [DATA_AND_SECURITY.md](DATA_AND_SECURITY.md) – Datenmodell, Index, Mailoperationen und Sicherheit.
+- [UI_AND_ROADMAP.md](UI_AND_ROADMAP.md) – Oberfläche, Phasen, Tests und Abnahme.
+
 | ID | Status | Thema | Vorschlag / zu klärende Frage |
 |---|---|---|---|
 | ADR-01 | Proposed | Architektur | Modularer Monolith; API und Worker zunächst gemeinsam hosten? Separate Prozesse nur bei messbarem Bedarf. |
